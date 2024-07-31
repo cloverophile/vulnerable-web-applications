@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Character Count Result</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="result-box">
+            <h1>Character Count</h1>
+            <div class="result-content">
+                <p id="inputText"></p>
+                <p id="charCount"></p>
+            </div>
+            <button id="backButton">Back</button>
+        </div>
+    </div>
+    <script>
+        const urlParams = new URLSearchParams(window.location.search);
+        const inputText = urlParams.get('inputText');
+        const charCount = urlParams.get('charCount');
+        
+        document.getElementById('inputText').textContent = `Text: ${inputText}`;
+        document.getElementById('charCount').textContent = `Character Count: ${charCount}`;
+
+        document.getElementById('backButton').addEventListener('click', () => {
+            window.history.back();
+        });
+    </script>
+</body>
+</html>
