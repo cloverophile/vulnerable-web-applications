@@ -12,7 +12,6 @@ app.use(express.static(path.join(__dirname, 'public')));
 app.post('/count', (req, res) => {
   const inputText = req.body.inputText;
 
-  // Command injection vulnerability: inputText is passed to the shell command
   exec(`echo ${inputText} | wc -m`, (err, stdout, stderr) => {
     if (err) {
       return res.send(`Error: ${err.message}`);
