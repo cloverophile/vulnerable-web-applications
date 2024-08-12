@@ -22,7 +22,7 @@ app.get('/', (req, res) => {
 app.post('/ping', (req, res) => {
   const { address } = req.body;
   if (!isSafeInput(address)) {
-    res.render('index', { result: null, error: 'Input contains blacklisted characters or commands.' });
+    res.render('index', { result: null, error: 'Invalid input.' });
     return;
   }
 
