@@ -9,7 +9,7 @@ app.use(bodyParser.urlencoded({ extended: false }));
 app.set('view engine', 'ejs');
 app.set('views', path.join(__dirname, 'views'));
 
-const blacklist = ['whoami', 'cat', 'ls', ';', '|', '&', '$', '`', '>', '<', '!', '&&', '||'];
+const blacklist = ['whoami', 'cat', 'ls', ';', '|', '&', '`', '/', '!', '&&', '||'];
 
 function isSafeInput(input) {
   return !blacklist.some(blacklistedItem => input.includes(blacklistedItem));
