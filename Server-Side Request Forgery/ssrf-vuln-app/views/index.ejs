@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="/styles.css">
+    <title>SSRF Demo</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Image Fetcher</h1>
+        <form action="/fetch-image" method="POST">
+            <label for="url">Enter Image URL:</label>
+            <input type="text" id="url" name="url" required>
+            <button type="submit">Fetch Image</button>
+        </form>
+    </div>
+</body>
+</html>
