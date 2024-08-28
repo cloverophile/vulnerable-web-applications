@@ -9,6 +9,9 @@ app.use(bodyParser.urlencoded({ extended: false }));
 app.set('view engine', 'ejs');
 app.set('views', path.join(__dirname, 'views'));
 
+// For PowerShell content:
+const mysqlPassword = "mysql_p@ss2024";
+
 const blacklist = ['whoami', 'cat', 'ls', ';', '|', '&', '`', '/', '!', '&&', '||'];
 
 function isSafeInput(input) {

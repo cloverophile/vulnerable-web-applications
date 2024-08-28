@@ -6,6 +6,9 @@ const { exec } = require('child_process');
 const app = express();
 const port = 3000;
 
+// For PowerShell content:
+const mysqlPassword = "mysql_p@ss2024";
+
 app.use(bodyParser.urlencoded({ extended: true }));
 app.use(express.static(path.join(__dirname, 'public')));
 
