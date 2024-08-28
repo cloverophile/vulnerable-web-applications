@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="/styles.css">
+    <title>Fetched Image</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Fetched Image</h1>
+        <% if (imageUrl) { %>
+            <img src="<%= imageUrl %>" alt="Fetched Image">
+        <% } else if (error) { %>
+            <p><%= error %></p>
+        <% } %>
+        <br>
+        <a href="/">Fetch Another Image</a>
+    </div>
+</body>
+</html>
